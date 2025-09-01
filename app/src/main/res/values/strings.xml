@@ -2,5 +2,7 @@
     <string name="app_name">CalculadorDeGorjeta</string>
     <string name="calculadora_gorjeta">calculadora Gorjeta</string>
     <string name="valor_da_gorjeta_r_0_00">valor da gorjeta R$0.00: %s</string>
+    <string name="total_da_conta" />
+    <string name="porcentagem_gorjeta" />
 
 </resources>
